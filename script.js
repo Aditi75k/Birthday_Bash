@@ -250,26 +250,6 @@ const questions = [
             "Anywhere with you is my perfect date. ❤️"
     },
 
-     {
-        question:
-            "What happened on 4th February? 👀",
-
-        answers: [
-            "Our first date",
-            "Our first kiss ❤️",
-            "Nothing 😌"
-        ],
-
-        correct: 1,
-
-        wrong:
-            "HOW COULD YOU FORGET THIS 😭",
-
-        correctMessage:
-            "Our first kiss. ❤️ A date I'll always remember."
-    },
-
-
     {
         question:
             "Who is more dramatic in this relationship? 🎭😂",
